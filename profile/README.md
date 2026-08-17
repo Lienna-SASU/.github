@@ -1,7 +1,9 @@
 <h1 align="center">Welcome to Lienna SASU</h1>
 
 <p align="center">
-  <strong>Building the future of voice-first AI agents.</strong>
+  <a href="https://lienna.eu">
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1500&color=3b82f6&center=true&vCenter=true&width=600&lines=Building+the+future+of+voice-first+AI.;Pioneering+Agentic+Workflows+for+Travel.;Running+Massive+LLMs+on+Edge+Devices." alt="Typing Animation" />
+  </a>
 </p>
 
 <p align="center">

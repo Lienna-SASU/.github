@@ -12,14 +12,14 @@
 
 ---
 
-## 🚀 About Us
+## About Us
 
 Lienna is an AI technology company developing **Estellar**, an advanced voice AI agent capable of holding natural conversations and taking real-world actions on behalf of users (like booking flights and coordinating travel).
 
 Our engineering focus:
-- 🎙️ **Ultra-Low Latency Voice UX:** Crafting the fastest, most natural conversational loops using cutting-edge STT and TTS models.
-- ⚡ **Agentic Workflows:** Orchestrating complex logic using tools like LangGraph to deeply integrate with booking APIs and user memory.
-- 🔒 **Privacy-First Intelligence:** Pushing the boundaries of Edge AI to run powerful language models entirely offline.
+- **Ultra-Low Latency Voice UX:** Crafting the fastest, most natural conversational loops using cutting-edge STT and TTS models.
+- **Agentic Workflows:** Orchestrating complex logic using tools like LangGraph to deeply integrate with booking APIs and user memory.
+- **Privacy-First Intelligence:** Pushing the boundaries of Edge AI to run powerful language models entirely offline.
 
-## 🔗 Connect with us
+## Connect with us
 Visit our official platform at [**lienna.eu**](https://lienna.eu) to learn more or to explore Estellar!
